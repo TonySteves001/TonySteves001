@@ -291,7 +291,7 @@ If you're interested in backend engineering, AI applications, intelligent agents
 
 I believe technology should not only be intelligent, but also reliable, scalable, and secure by design.
 
-I am interested in understanding and engineering the systems beneath the products we use — from backend infrastructure and distributed applications to AI models, intelligent agents, and application security.
+I am interested in understanding and engineering the systems beneath the products we use, from backend infrastructure and distributed applications to AI models, intelligent agents, and application security.
 
 **Engineering intelligent systems. Building reliable software. Securing innovation.**
 
